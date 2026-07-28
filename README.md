@@ -394,47 +394,15 @@ Before deploying:
 
 # 📸 Screenshots
 
-Create a folder named:
+<img width="1602" height="876" alt="image" src="https://github.com/user-attachments/assets/40caf780-4177-4e70-9e42-30806617ddda" />
+<img width="685" height="871" alt="image" src="https://github.com/user-attachments/assets/2edf0d76-0169-4924-8a38-9504602e7dcf" />
+<img width="1288" height="874" alt="image" src="https://github.com/user-attachments/assets/865df3a8-91ca-42c0-8972-68d92b998694" />
+<img width="1896" height="875" alt="image" src="https://github.com/user-attachments/assets/044661a2-b35c-487a-bb72-7c96fd87bfb4" />
+<img width="1895" height="878" alt="image" src="https://github.com/user-attachments/assets/05c65aa1-4a47-4eb7-a78d-2f0b7f193245" />
 
-```
-screenshots/
-```
 
-Example:
 
-```
-screenshots/
 
-home.png
-marketplace.png
-horse-details.png
-sell-horse.png
-forum.png
-login.png
-register.png
-favorites.png
-profile.png
-```
-
-Then add:
-
-```markdown
-## Home
-
-![Home](screenshots/home.png)
-
-## Marketplace
-
-![Marketplace](screenshots/marketplace.png)
-
-## Horse Details
-
-![Horse Details](screenshots/horse-details.png)
-
-## Community Forum
-
-![Forum](screenshots/forum.png)
-```
 
 ---
 
